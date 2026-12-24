@@ -1,2 +1,5 @@
-# codeaibc-mubashir418555-burger-o-boss
-burger-o-boss by Mubashir khan
+# burger-o-boss
+
+Built by **Mubashir khan** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/mubashir418555/burger-o-boss/
